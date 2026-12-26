@@ -1,0 +1,305 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "8a8de604-3cda-4b9c-b29a-7d9bc7c970d1",
+  "files": [
+    "__original-animation-0.bin",
+    "__original-animation-1.bin",
+    "__original-animation-2.bin",
+    "__original-animation-3.bin",
+    "__original-animation-4.bin"
+  ],
+  "subMetas": {
+    "0b568": {
+      "importer": "gltf-mesh",
+      "uuid": "8a8de604-3cda-4b9c-b29a-7d9bc7c970d1@0b568",
+      "displayName": "",
+      "id": "0b568",
+      "name": "Cylinder.001.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1810
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f42a2": {
+      "importer": "gltf-animation",
+      "uuid": "8a8de604-3cda-4b9c-b29a-7d9bc7c970d1@f42a2",
+      "displayName": "",
+      "id": "f42a2",
+      "name": "Skeleton_Attack.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.9333333373069763
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "feec5": {
+      "importer": "gltf-animation",
+      "uuid": "8a8de604-3cda-4b9c-b29a-7d9bc7c970d1@feec5",
+      "displayName": "",
+      "id": "feec5",
+      "name": "Skeleton_Death.animation",
+      "userData": {
+        "gltfIndex": 1,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.36666667461395264
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "5b703": {
+      "importer": "gltf-animation",
+      "uuid": "8a8de604-3cda-4b9c-b29a-7d9bc7c970d1@5b703",
+      "displayName": "",
+      "id": "5b703",
+      "name": "Skeleton_Idle.animation",
+      "userData": {
+        "gltfIndex": 2,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.6666667461395264
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "9a232": {
+      "importer": "gltf-animation",
+      "uuid": "8a8de604-3cda-4b9c-b29a-7d9bc7c970d1@9a232",
+      "displayName": "",
+      "id": "9a232",
+      "name": "Skeleton_Running.animation",
+      "userData": {
+        "gltfIndex": 3,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 1
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "730f7": {
+      "importer": "gltf-animation",
+      "uuid": "8a8de604-3cda-4b9c-b29a-7d9bc7c970d1@730f7",
+      "displayName": "",
+      "id": "730f7",
+      "name": "Skeleton_Spawn.animation",
+      "userData": {
+        "gltfIndex": 4,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 2.9000000953674316
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "c7191": {
+      "importer": "gltf-skeleton",
+      "uuid": "8a8de604-3cda-4b9c-b29a-7d9bc7c970d1@c7191",
+      "displayName": "",
+      "id": "c7191",
+      "name": "SkeletonArmature.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 12
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "75f0e": {
+      "importer": "gltf-material",
+      "uuid": "8a8de604-3cda-4b9c-b29a-7d9bc7c970d1@75f0e",
+      "displayName": "",
+      "id": "75f0e",
+      "name": "Skeleton.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2d32c": {
+      "importer": "gltf-scene",
+      "uuid": "8a8de604-3cda-4b9c-b29a-7d9bc7c970d1@2d32c",
+      "displayName": "",
+      "id": "2d32c",
+      "name": "skeleton.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "animationImportSettings": [
+      {
+        "name": "Skeleton_Attack",
+        "duration": 0.9333333373069763,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Skeleton_Attack",
+            "from": 0,
+            "to": 0.9333333373069763,
+            "wrapMode": 2,
+            "previousId": "f42a2"
+          }
+        ]
+      },
+      {
+        "name": "Skeleton_Death",
+        "duration": 0.36666667461395264,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Skeleton_Death",
+            "from": 0,
+            "to": 0.36666667461395264,
+            "wrapMode": 2,
+            "previousId": "feec5"
+          }
+        ]
+      },
+      {
+        "name": "Skeleton_Idle",
+        "duration": 2.6666667461395264,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Skeleton_Idle",
+            "from": 0,
+            "to": 2.6666667461395264,
+            "wrapMode": 2,
+            "previousId": "5b703"
+          }
+        ]
+      },
+      {
+        "name": "Skeleton_Running",
+        "duration": 1,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Skeleton_Running",
+            "from": 0,
+            "to": 1,
+            "wrapMode": 2,
+            "previousId": "9a232"
+          }
+        ]
+      },
+      {
+        "name": "Skeleton_Spawn",
+        "duration": 2.9000000953674316,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Skeleton_Spawn",
+            "from": 0,
+            "to": 2.9000000953674316,
+            "wrapMode": 2,
+            "previousId": "730f7"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8a8de604-3cda-4b9c-b29a-7d9bc7c970d1@0b568"
+      ],
+      "skeletons": [
+        "8a8de604-3cda-4b9c-b29a-7d9bc7c970d1@c7191"
+      ],
+      "textures": [],
+      "materials": [
+        "8a8de604-3cda-4b9c-b29a-7d9bc7c970d1@75f0e"
+      ],
+      "scenes": [
+        "8a8de604-3cda-4b9c-b29a-7d9bc7c970d1@2d32c"
+      ]
+    }
+  }
+}

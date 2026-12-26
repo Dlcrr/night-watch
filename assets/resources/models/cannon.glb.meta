@@ -1,0 +1,148 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "b2a6254d-9b56-4711-9834-cdc8c3131764",
+  "files": [],
+  "subMetas": {
+    "b3af5": {
+      "importer": "gltf-mesh",
+      "uuid": "b2a6254d-9b56-4711-9834-cdc8c3131764@b3af5",
+      "displayName": "",
+      "id": "b3af5",
+      "name": "Cylinder.198.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 440
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d634a": {
+      "importer": "gltf-mesh",
+      "uuid": "b2a6254d-9b56-4711-9834-cdc8c3131764@d634a",
+      "displayName": "",
+      "id": "d634a",
+      "name": "Cylinder.121.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 1168
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2772f": {
+      "importer": "gltf-mesh",
+      "uuid": "b2a6254d-9b56-4711-9834-cdc8c3131764@2772f",
+      "displayName": "",
+      "id": "2772f",
+      "name": "Cylinder.197.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 400
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0642e": {
+      "importer": "gltf-material",
+      "uuid": "b2a6254d-9b56-4711-9834-cdc8c3131764@0642e",
+      "displayName": "",
+      "id": "0642e",
+      "name": "Dark.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b3b37": {
+      "importer": "gltf-material",
+      "uuid": "b2a6254d-9b56-4711-9834-cdc8c3131764@b3b37",
+      "displayName": "",
+      "id": "b3b37",
+      "name": "Light.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a6dc2": {
+      "importer": "gltf-scene",
+      "uuid": "b2a6254d-9b56-4711-9834-cdc8c3131764@a6dc2",
+      "displayName": "",
+      "id": "a6dc2",
+      "name": "cannon.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b2a6254d-9b56-4711-9834-cdc8c3131764@b3af5",
+        "b2a6254d-9b56-4711-9834-cdc8c3131764@d634a",
+        "b2a6254d-9b56-4711-9834-cdc8c3131764@2772f"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "b2a6254d-9b56-4711-9834-cdc8c3131764@0642e",
+        "b2a6254d-9b56-4711-9834-cdc8c3131764@b3b37"
+      ],
+      "scenes": [
+        "b2a6254d-9b56-4711-9834-cdc8c3131764@a6dc2"
+      ]
+    }
+  }
+}

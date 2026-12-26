@@ -1,0 +1,343 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "983eaae3-a2a8-448a-b9d5-c23f89273b88",
+  "files": [
+    "__original-animation-0.bin",
+    "__original-animation-1.bin",
+    "__original-animation-2.bin",
+    "__original-animation-3.bin",
+    "__original-animation-4.bin",
+    "__original-animation-5.bin"
+  ],
+  "subMetas": {
+    "54717": {
+      "importer": "gltf-animation",
+      "uuid": "983eaae3-a2a8-448a-b9d5-c23f89273b88@54717",
+      "displayName": "",
+      "id": "54717",
+      "name": "ZombieAttack.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 3.7916667461395264
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "cc204": {
+      "importer": "gltf-mesh",
+      "uuid": "983eaae3-a2a8-448a-b9d5-c23f89273b88@cc204",
+      "displayName": "",
+      "id": "cc204",
+      "name": "Zombie_CylinderMesh.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2116
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7e68f": {
+      "importer": "gltf-animation",
+      "uuid": "983eaae3-a2a8-448a-b9d5-c23f89273b88@7e68f",
+      "displayName": "",
+      "id": "7e68f",
+      "name": "ZombieBite.animation",
+      "userData": {
+        "gltfIndex": 1,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 5.041666507720947
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "ea51a": {
+      "importer": "gltf-animation",
+      "uuid": "983eaae3-a2a8-448a-b9d5-c23f89273b88@ea51a",
+      "displayName": "",
+      "id": "ea51a",
+      "name": "ZombieCrawl.animation",
+      "userData": {
+        "gltfIndex": 2,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 5.125
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "a8505": {
+      "importer": "gltf-animation",
+      "uuid": "983eaae3-a2a8-448a-b9d5-c23f89273b88@a8505",
+      "displayName": "",
+      "id": "a8505",
+      "name": "ZombieIdle.animation",
+      "userData": {
+        "gltfIndex": 3,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 5.541666507720947
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "06a1a": {
+      "importer": "gltf-animation",
+      "uuid": "983eaae3-a2a8-448a-b9d5-c23f89273b88@06a1a",
+      "displayName": "",
+      "id": "06a1a",
+      "name": "ZombieRun.animation",
+      "userData": {
+        "gltfIndex": 4,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.7916666865348816
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "c9cf1": {
+      "importer": "gltf-animation",
+      "uuid": "983eaae3-a2a8-448a-b9d5-c23f89273b88@c9cf1",
+      "displayName": "",
+      "id": "c9cf1",
+      "name": "ZombieWalk.animation",
+      "userData": {
+        "gltfIndex": 5,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 4
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "d7a7e": {
+      "importer": "gltf-skeleton",
+      "uuid": "983eaae3-a2a8-448a-b9d5-c23f89273b88@d7a7e",
+      "displayName": "",
+      "id": "d7a7e",
+      "name": "Zombie.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 41
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bc290": {
+      "importer": "gltf-material",
+      "uuid": "983eaae3-a2a8-448a-b9d5-c23f89273b88@bc290",
+      "displayName": "",
+      "id": "bc290",
+      "name": "Texture.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "effa7": {
+      "importer": "gltf-scene",
+      "uuid": "983eaae3-a2a8-448a-b9d5-c23f89273b88@effa7",
+      "displayName": "",
+      "id": "effa7",
+      "name": "zombie.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "animationImportSettings": [
+      {
+        "name": "ZombieAttack",
+        "duration": 3.7916667461395264,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "ZombieAttack",
+            "from": 0,
+            "to": 3.7916667461395264,
+            "wrapMode": 2,
+            "previousId": "54717"
+          }
+        ]
+      },
+      {
+        "name": "ZombieBite",
+        "duration": 5.041666507720947,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "ZombieBite",
+            "from": 0,
+            "to": 5.041666507720947,
+            "wrapMode": 2,
+            "previousId": "7e68f"
+          }
+        ]
+      },
+      {
+        "name": "ZombieCrawl",
+        "duration": 5.125,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "ZombieCrawl",
+            "from": 0,
+            "to": 5.125,
+            "wrapMode": 2,
+            "previousId": "ea51a"
+          }
+        ]
+      },
+      {
+        "name": "ZombieIdle",
+        "duration": 5.541666507720947,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "ZombieIdle",
+            "from": 0,
+            "to": 5.541666507720947,
+            "wrapMode": 2,
+            "previousId": "a8505"
+          }
+        ]
+      },
+      {
+        "name": "ZombieRun",
+        "duration": 0.7916666865348816,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "ZombieRun",
+            "from": 0,
+            "to": 0.7916666865348816,
+            "wrapMode": 2,
+            "previousId": "06a1a"
+          }
+        ]
+      },
+      {
+        "name": "ZombieWalk",
+        "duration": 4,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "ZombieWalk",
+            "from": 0,
+            "to": 4,
+            "wrapMode": 2,
+            "previousId": "c9cf1"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "983eaae3-a2a8-448a-b9d5-c23f89273b88@cc204"
+      ],
+      "skeletons": [
+        "983eaae3-a2a8-448a-b9d5-c23f89273b88@d7a7e"
+      ],
+      "textures": [],
+      "materials": [
+        "983eaae3-a2a8-448a-b9d5-c23f89273b88@bc290"
+      ],
+      "scenes": [
+        "983eaae3-a2a8-448a-b9d5-c23f89273b88@effa7"
+      ]
+    }
+  }
+}
